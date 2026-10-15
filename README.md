@@ -83,13 +83,12 @@ Our codes benefits from the excellent [NAVSIM](https://github.com/autonomousvisi
 If you use PersonaDrive, please consider citing:
 
 ```bibtex
-@misc{lee2026personadrivecontrollabletrajectoryprediction,
-      title={PersonaDrive: Controllable Trajectory Prediction with Multi-Dimensional Driving Personas}, 
-      author={Chan Lee and Kimin Yun and Yuseok Bae and Seong Tae Kim and Jung Uk Kim},
-      year={2026},
-      eprint={2608.15230},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2608.15230}, 
+@inproceedings{lee2026personadrive,
+  title={PersonaDrive: Controllable Trajectory Prediction with Multi-Dimensional Driving Personas},
+  author={Lee, Chan and Yun, Kimin and Bae, Yuseok and Kim, Seong Tae and Kim, Jung Uk},
+  booktitle={European Conference on Computer Vision},
+  pages={77--95},
+  year={2026},
+  organization={Springer}
 }
 ```
